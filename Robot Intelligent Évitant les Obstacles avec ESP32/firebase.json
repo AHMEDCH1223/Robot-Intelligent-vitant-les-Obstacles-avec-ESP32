@@ -1,0 +1,7 @@
+{
+  "robot": {
+    "distance": 0,
+    "status": "idle",
+    "obstacle_detected": false
+  }
+}
